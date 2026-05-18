@@ -1,0 +1,159 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-15 12:33+0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: .\library\models.py:7
+msgid "Name"
+msgstr "Name"
+
+#: .\library\models.py:8
+msgid "Birth year"
+msgstr "Geburtsjahr"
+
+#: .\library\models.py:16 .\library\templates\books\add.html:29
+#: .\library\templates\books\list.html:84
+msgid "Title"
+msgstr "Titel"
+
+#: .\library\models.py:17 .\library\templates\books\add.html:39
+#: .\library\templates\books\list.html:86
+msgid "Year"
+msgstr "Jahr"
+
+#: .\library\models.py:20 .\library\templates\books\add.html:49
+#: .\library\templates\books\list.html:88
+msgid "Author"
+msgstr "Autor"
+
+#: .\library\models.py:32
+msgid "Login time"
+msgstr "Anmeldezeit"
+
+#: .\library\models.py:35
+msgid "Logout time"
+msgstr "Abmeldezeit"
+
+#: .\library\models.py:41
+msgid "Duration"
+msgstr "Dauer"
+
+#: .\library\templates\books\add.html:8 .\library\templates\books\add.html:20
+#: .\library\templates\books\list.html:57
+msgid "Add Book"
+msgstr "Buch hinzufügen"
+
+#: .\library\templates\books\add.html:69 .\library\templates\books\edit.html:32
+msgid "Save"
+msgstr "Speichern"
+
+#: .\library\templates\books\delete.html:8
+msgid "Delete"
+msgstr "Löschen"
+
+#: .\library\templates\books\delete.html:20
+msgid "Delete Book"
+msgstr "Buch löschen"
+
+#: .\library\templates\books\delete.html:25
+msgid "Are you sure you want to delete"
+msgstr "Sind Sie sicher, dass Sie löschen möchten"
+
+#: .\library\templates\books\delete.html:38
+msgid "Yes, delete"
+msgstr "Ja, löschen"
+
+#: .\library\templates\books\delete.html:45
+msgid "Back"
+msgstr "Zurück"
+
+#: .\library\templates\books\edit.html:8
+msgid "Edit"
+msgstr "Bearbeiten"
+
+#: .\library\templates\books\edit.html:20
+msgid "Edit Book"
+msgstr "Buch bearbeiten"
+
+#: .\library\templates\books\list.html:7
+msgid "Books"
+msgstr "Bücher"
+
+#: .\library\templates\books\list.html:49
+msgid "Book List"
+msgstr "Bücherliste"
+
+#: .\library\templates\books\list.html:63
+#: .\library\templates\books\password_change.html:8
+#: .\library\templates\books\password_change.html:24
+#: .\library\templates\books\password_change.html:37
+msgid "Change Password"
+msgstr "Passwort ändern"
+
+#: .\library\templates\books\list.html:71
+msgid "Logout"
+msgstr "Abmelden"
+
+#: .\library\templates\books\list.html:91
+msgid "Actions"
+msgstr "Aktionen"
+
+#: .\library\templates\books\login.html:8
+#: .\library\templates\books\login.html:24
+#: .\library\templates\books\login.html:63
+#: .\library\templates\books\register.html:51
+msgid "Login"
+msgstr "Anmelden"
+
+#: .\library\templates\books\login.html:36
+msgid "Username"
+msgstr "Benutzername"
+
+#: .\library\templates\books\login.html:50
+msgid "Password"
+msgstr "Passwort"
+
+#: .\library\templates\books\login.html:71
+msgid "Don’t have an account?"
+msgstr "Noch kein Konto?"
+
+#: .\library\templates\books\login.html:75
+#: .\library\templates\books\register.html:39
+msgid "Register"
+msgstr "Registrieren"
+
+#: .\library\templates\books\register.html:10
+#: .\library\templates\books\register.html:26
+msgid "Registration"
+msgstr "Registrierung"
+
+#: .\library\templates\books\register.html:47
+msgid "Already have an account?"
+msgstr "Sie haben bereits ein Konto?"
+
+#: .\library_project\settings.py:111
+msgid "Ukrainian"
+msgstr "Ukrainisch"
+
+#: .\library_project\settings.py:112
+msgid "English"
+msgstr "Englisch"
+
+#: .\library_project\settings.py:113
+msgid "German"
+msgstr "Deutsch"

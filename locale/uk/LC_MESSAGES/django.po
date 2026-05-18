@@ -1,0 +1,161 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-15 12:33+0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n % 10 == 1 && n % 100 != "
+"11 ? 0 : n % 1 == 0 && n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % "
+"100 > 14) ? 1 : n % 1 == 0 && (n % 10 ==0 || (n % 10 >=5 && n % 10 <=9) || "
+"(n % 100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
+#: .\library\models.py:7
+msgid "Name"
+msgstr "Ім'я"
+
+#: .\library\models.py:8
+msgid "Birth year"
+msgstr "Рік народження"
+
+#: .\library\models.py:16 .\library\templates\books\add.html:29
+#: .\library\templates\books\list.html:84
+msgid "Title"
+msgstr "Назва"
+
+#: .\library\models.py:17 .\library\templates\books\add.html:39
+#: .\library\templates\books\list.html:86
+msgid "Year"
+msgstr "Рік"
+
+#: .\library\models.py:20 .\library\templates\books\add.html:49
+#: .\library\templates\books\list.html:88
+msgid "Author"
+msgstr "Автор"
+
+#: .\library\models.py:32
+msgid "Login time"
+msgstr "Час входу"
+
+#: .\library\models.py:35
+msgid "Logout time"
+msgstr "Час виходу"
+
+#: .\library\models.py:41
+msgid "Duration"
+msgstr "Тривалість"
+
+#: .\library\templates\books\add.html:8 .\library\templates\books\add.html:20
+#: .\library\templates\books\list.html:57
+msgid "Add Book"
+msgstr "Додати книгу"
+
+#: .\library\templates\books\add.html:69 .\library\templates\books\edit.html:32
+msgid "Save"
+msgstr "Зберегти"
+
+#: .\library\templates\books\delete.html:8
+msgid "Delete"
+msgstr "Видалити"
+
+#: .\library\templates\books\delete.html:20
+msgid "Delete Book"
+msgstr "Видалити книгу"
+
+#: .\library\templates\books\delete.html:25
+msgid "Are you sure you want to delete"
+msgstr "Ви впевнені, що хочете видалити"
+
+#: .\library\templates\books\delete.html:38
+msgid "Yes, delete"
+msgstr "Так, видалити"
+
+#: .\library\templates\books\delete.html:45
+msgid "Back"
+msgstr "Назад"
+
+#: .\library\templates\books\edit.html:8
+msgid "Edit"
+msgstr "Редагувати"
+
+#: .\library\templates\books\edit.html:20
+msgid "Edit Book"
+msgstr "Редагувати книгу"
+
+#: .\library\templates\books\list.html:7
+msgid "Books"
+msgstr "Книги"
+
+#: .\library\templates\books\list.html:49
+msgid "Book List"
+msgstr "Список книг"
+
+#: .\library\templates\books\list.html:63
+#: .\library\templates\books\password_change.html:8
+#: .\library\templates\books\password_change.html:24
+#: .\library\templates\books\password_change.html:37
+msgid "Change Password"
+msgstr "Змінити пароль"
+
+#: .\library\templates\books\list.html:71
+msgid "Logout"
+msgstr "Вийти"
+
+#: .\library\templates\books\list.html:91
+msgid "Actions"
+msgstr "Дії"
+
+#: .\library\templates\books\login.html:8
+#: .\library\templates\books\login.html:24
+#: .\library\templates\books\login.html:63
+#: .\library\templates\books\register.html:51
+msgid "Login"
+msgstr "Вхід"
+
+#: .\library\templates\books\login.html:36
+msgid "Username"
+msgstr "Ім'я користувача"
+
+#: .\library\templates\books\login.html:50
+msgid "Password"
+msgstr "Пароль"
+
+#: .\library\templates\books\login.html:71
+msgid "Don’t have an account?"
+msgstr "Немає акаунта?"
+
+#: .\library\templates\books\login.html:75
+#: .\library\templates\books\register.html:39
+msgid "Register"
+msgstr "Реєстрація"
+
+#: .\library\templates\books\register.html:10
+#: .\library\templates\books\register.html:26
+msgid "Registration"
+msgstr "Реєстрація"
+
+#: .\library\templates\books\register.html:47
+msgid "Already have an account?"
+msgstr "Вже маєте акаунт?"
+
+#: .\library_project\settings.py:111
+msgid "Ukrainian"
+msgstr "Українська"
+
+#: .\library_project\settings.py:112
+msgid "English"
+msgstr "Англійська"
+
+#: .\library_project\settings.py:113
+msgid "German"
+msgstr "Німецька"

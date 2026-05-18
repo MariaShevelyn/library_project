@@ -1,0 +1,143 @@
+{% load i18n %}
+
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>{% trans "Books" %}</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container mt-3">
+    <form action="/i18n/setlang/"
+          method="post">
+
+        {% csrf_token %}
+        <button type="submit"
+                name="language"
+                value="uk"
+                class="btn btn-outline-primary btn-sm">
+            UA
+        </button>
+
+        <button type="submit"
+                name="language"
+                value="en"
+                class="btn btn-outline-success btn-sm">
+            EN
+        </button>
+
+        <button type="submit"
+                name="language"
+                value="de"
+                class="btn btn-outline-dark btn-sm">
+            DE
+        </button>
+    </form>
+</div>
+
+</div>
+
+<div class="container mt-4">
+
+    <h1 class="mb-4">
+        📚 {% trans "Book List" %}
+    </h1>
+
+    <div class="mb-3">
+
+        {% if user.groups.all.0.name == 'Manager' %}
+
+            <a href="/add/" class="btn btn-primary">
+                ➕ {% trans "Add Book" %}
+            </a>
+
+        {% endif %}
+
+        <a href="/password_change/" class="btn btn-warning">
+            🔑 {% trans "Change Password" %}
+        </a>
+
+        <form action="/logout/" method="POST" style="display:inline;">
+
+            {% csrf_token %}
+
+            <button type="submit" class="btn btn-danger">
+                🚪 {% trans "Logout" %}
+            </button>
+
+        </form>
+
+    </div>
+
+    <table class="table table-striped">
+
+        <thead>
+
+            <tr>
+
+                <th>{% trans "Title" %}</th>
+
+                <th>{% trans "Year" %}</th>
+
+                <th>{% trans "Author" %}</th>
+
+                {% if user.groups.all.0.name == 'Manager' %}
+                    <th>{% trans "Actions" %}</th>
+                {% endif %}
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            {% for book in books %}
+
+            <tr>
+
+                <td>{{ book.title }}</td>
+
+                <td>{{ book.year }}</td>
+
+                <td>{{ book.author.name }}</td>
+
+                {% if user.groups.all.0.name == 'Manager' %}
+
+                <td>
+
+                    <a href="/edit/{{ book.id }}/"
+                       class="btn btn-warning btn-sm">
+
+                        ✏️
+
+                    </a>
+
+                    <a href="/delete/{{ book.id }}/"
+                       class="btn btn-danger btn-sm">
+
+                        ❌
+
+                    </a>
+
+                </td>
+
+                {% endif %}
+
+            </tr>
+
+            {% endfor %}
+
+        </tbody>
+
+    </table>
+
+</div>
+
+</body>
+</html>
